@@ -1,0 +1,37 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+--version  0.05 seconds
+'Shuffle.tripleSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.quadrupleSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+Overlap.lean  2.90 seconds
+'Shuffle.rankCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.overlapCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.diagonalLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.shuffleError' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bound.lean  3.77 seconds
+'Shuffle.orthogonal' does not depend on any axioms
+'Shuffle.tightFour' does not depend on any axioms
+Sharp.lean  0.70 seconds
+'Shuffle.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gain.lean  3.22 seconds
+enumerated table pairs by n [(2, 4), (3, 12), (4, 33506), (5, 32), (6, 41), (7, 2), (8, 3)]
+cyclic 2 variance 1/8 linear 1/12 error 1/24 cap 1/16
+cyclic 3 variance 29/405 linear 8/135 error 1/81 cap 4/243
+cyclic 4 variance 43/840 linear 5/112 error 11/1680 cap 1/128
+nonzero covariance of either sign and unequal linear estimates found
+odd cyclic family through 42 rows agrees with the sharpness formula
+joint compression, exchange of tables and decision certificates passed
+opposite and constant scores, invalid input tests passed
+check.py  37.76 seconds
+variance ratio by counts agrees for h = 4 through 100
+lower variance design shared by bounded covariance
+rows 10000 mean drops 4999/39996 41658331667/333300000000
+variance of gap, independent 124918762501249699985003/9995000699970000000000000000 shared 2499000100004999/999800010000000000000000
+variance ratio 24988750250299999997/4997500300009997 approx 5000.249874972496
+proxy MSE cap 50004999/19994000000000000
+demo.py  4.55 seconds
+PASS in 52.95 seconds
+Peak child RSS, MiB 1185.2
+Lifetime peak physical footprints in bytes, child order [11928152, 211453840, 219723296, 52787120, 204567904, 26296752, 24854960] driver 10191280
+Max child plus driver peaks, MiB 219.3
